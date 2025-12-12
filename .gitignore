@@ -1,0 +1,47 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Local development files
+*.tgz
+*.seed
+*.cert
+*.key
+
+# Test and coverage
+/coverage/
+.nyc_output/
+/build/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.user
+*.bak
+*.png
+*.svg
+*.jpg
+*.gif
+
