@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/logo/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond Speed: Green Coding</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- Title Slide -->
+            <section class="title-slide">
+                <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 1rem; backdrop-filter: blur(10px);">
+                    <h1>Beyond Speed</h1>
+                    <h3>Why Your Python Code Needs to be Energy-Aware</h3>
+                    <p style="margin-top: 2rem;">
+                        <strong>Hendri Karisma</strong><br>
+                        <small>STMIK Tazkia | Jejakin.com</small>
+                    </p>
+                    <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 2rem;">
+                        <img src="/logo/logo-jejakin.png" style="height: 60px; background: white; padding: 10px; border-radius: 5px;">
+                        <!-- Logo Placeholder -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profile -->
+            <section>
+                <h2>HELLO! I AM HENDRI KARISMA</h2>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4;">
+                        <img src="/intro_photo.png" style="border-radius: 10px;">
+                    </div>
+                    <div class="flex-item" style="text-align: left; font-size: 0.8em;">
+                        <ul>
+                            <li><strong>VP Engineering & AI</strong> at Jejakin.com</li>
+                            <li><strong>Products:</strong> Carbon IQ, Carbon Atlas, Carbon Space</li>
+                            <li><strong>Expertise:</strong> Data Platform, AI for Geo-Info, Bio-Acoustics</li>
+                            <li><strong>Lecturer</strong> at STMIK Tazkia</li>
+                        </ul>
+                        <div style="margin-top: 1rem;">
+                            <p><i class="fab fa-twitter"></i> @infoHendri</p>
+                            <p><i class="fab fa-instagram"></i> @karism4_</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Context -->
+            <section>
+                <section>
+                    <h2 class="text-green">The Context</h2>
+                    <h3>From Paris to Python</h3>
+                </section>
+                
+                <section>
+                    <h3>The Climate Crisis</h3>
+                    <div class="flex-container">
+                        <div class="flex-item bg-green-light">
+                            <h4>Target</h4>
+                            <p>Global warming &lt; 1.5°C</p>
+                        </div>
+                        <div class="flex-item bg-blue-light">
+                            <h4>Current Reality</h4>
+                            <p>Heading to 2.5–3°C</p>
+                        </div>
+                    </div>
+                    <div class="shadow-box" style="margin-top: 2rem;">
+                        <h4>IT Sector Impact</h4>
+                        <p>2-3% of Global Emissions (Similar to Aviation)</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h3>Three Pillars of Modern Tech</h3>
+                    <div class="tech-icons">
+                        <div class="tech-icon-box" style="border: 2px solid var(--ai-purple); color: var(--ai-purple);">
+                            <i class="fas fa-brain fa-2x"></i>
+                            <span>AI</span>
+                        </div>
+                        <div class="tech-icon-box" style="border: 2px solid var(--tech-blue); color: var(--tech-blue);">
+                            <i class="fas fa-shield-alt fa-2x"></i>
+                            <span>Security</span>
+                        </div>
+                        <div class="tech-icon-box" style="border: 2px solid var(--jejakin-green); color: var(--jejakin-green);">
+                            <i class="fas fa-leaf fa-2x"></i>
+                            <span>Sustain</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 2rem;">Sustainability is no longer optional.</p>
+                </section>
+            </section>
+
+            <!-- Theory -->
+            <section>
+                <section>
+                    <h2 class="text-blue">Green Software Engineering</h2>
+                    <p>Type 1: Green IN (Efficiency) vs Type 2: Green BY (Enabler)</p>
+                </section>
+
+                <section>
+                    <h3>Complexity = Energy</h3>
+                    <div class="code-comparison">
+                        <div class="bg-blue-light">
+                            <h4>$O(n^2)$</h4>
+                            <p>Polynomial</p>
+                            <p class="text-green">Energy Efficient</p>
+                        </div>
+                        <div class="bg-green-light" style="background-color: #ffd70033;">
+                            <h4>$O(2^n)$</h4>
+                            <p>Exponential</p>
+                            <p class="text-orange">Energy Hog</p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+            
+            <!-- Code Cases -->
+            <section>
+                <h2>10 Sample Cases</h2>
+                <p>Brute Force vs Green Strategy</p>
+            </section>
+
+            <section>
+                <h3>Case 1: Coin Change</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def coin_brute(coins, amount):
+    # returns minimum number of coins or float('inf') if impossible
+    if amount == 0:
+        return 0
+    if amount &lt; 0:
+        return float('inf')
+    res = float('inf')
+    for coin in coins:
+        sub = coin_brute(coins, amount - coin)
+        if sub != float('inf'):
+            res = min(res, sub + 1)
+    return res
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def coin_green(coins, amount):
+    dp = [float('inf')] * (amount + 1)
+    dp[0] = 0
+    for i in range(1, amount + 1):
+        for coin in coins:
+            if i - coin &gt;= 0:
+                dp[i] = min(dp[i], dp[i - coin] + 1)
+    return dp[amount] if dp[amount] != float('inf') else -1
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Coin Change</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: The green algorithm uses Dynamic Programming (Memoization) to store and reuse solutions to subproblems.</li><li>Improvement: The brute-force version has an exponential time complexity (O(c^n)), while the DP version is polynomial (O(n*c)).</li><li>Result: For an amount of 18, the green version is ~800x faster and uses ~3x less memory.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_Coin_Change.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 2: Longest Common Subsequence (LCS)</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def lcs_brute(X, Y, m=None, n=None):
+    if m is None: m = len(X)
+    if n is None: n = len(Y)
+    if m == 0 or n == 0:
+        return 0
+    if X[m-1] == Y[n-1]:
+        return 1 + lcs_brute(X, Y, m-1, n-1)
+    else:
+        return max(lcs_brute(X, Y, m, n-1), lcs_brute(X, Y, m-1, n))
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def lcs_green(X, Y):
+    m, n = len(X), len(Y)
+    L = [[0] * (n+1) for _ in range(m+1)]
+    for i in range(1, m+1):
+        for j in range(1, n+1):
+            if X[i-1] == Y[j-1]:
+                L[i][j] = L[i-1][j-1] + 1
+            else:
+                L[i][j] = max(L[i-1][j], L[i][j-1])
+    return L[m][n]
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Longest Common Subsequence (LCS)</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Dynamic Programming (Tabulation) is used to build up the solution from smaller subproblems.</li><li>Improvement: Avoids re-computation of the same subproblems.</li><li>Result: For strings of length ~10, the green algorithm is ~215x faster.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_LCS.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 3: 0/1 Knapsack</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def knap_brute(W, wt, val, n=None):
+    if n is None: n = len(wt)
+    if n == 0 or W == 0:
+        return 0
+    if wt[n-1] &gt; W:
+        return knap_brute(W, wt, val, n-1)
+    else:
+        return max(val[n-1] + knap_brute(W-wt[n-1], wt, val, n-1), knap_brute(W, wt, val, n-1))
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def knap_green(W, wt, val):
+    n = len(wt)
+    K = [[0 for _ in range(W+1)] for _ in range(n+1)]
+    for i in range(1, n+1):
+        for w in range(1, W+1):
+            if wt[i-1] &lt;= w:
+                K[i][w] = max(val[i-1] + K[i-1][w-wt[i-1]], K[i-1][w])
+            else:
+                K[i][w] = K[i-1][w]
+    return K[n][W]
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: 0/1 Knapsack</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Dynamic Programming (Tabulation).</li><li>Improvement: Converts an exponential problem into a pseudo-polynomial one.</li><li>Result: While the brute force is faster for very small inputs, the DP approach scales much better. For 8 items with a weight limit of 20, the brute force is faster, but this trend reverses quickly with larger inputs.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_Knapsack.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 4: Matrix Chain Multiplication</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def matrix_brute(p, i, j):
+    if i == j:
+        return 0
+    _min = sys.maxsize
+    for k in range(i, j):
+        count = (matrix_brute(p, i, k) + matrix_brute(p, k+1, j) + p[i-1] * p[k] * p[j])
+        if count &lt; _min:
+            _min = count
+    return _min
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def matrix_green(p):
+    n = len(p)
+    m = [[0 for _ in range(n)] for _ in range(n)]
+    for L in range(2, n):
+        for i in range(1, n - L + 1):
+            j = i + L - 1
+            m[i][j] = sys.maxsize
+            for k in range(i, j):
+                q = m[i][k] + m[k+1][j] + p[i-1] * p[k] * p[j]
+                if q &lt; m[i][j]:
+                    m[i][j] = q
+    return m[1][n-1]
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Matrix Chain Multiplication</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Dynamic Programming.</li><li>Improvement: Reduces the complexity from exponential to polynomial.</li><li>Result: For a chain of 5 matrices, the green algorithm is ~1.2x faster. The improvement grows significantly with `n`.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_Matrix_Chain.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 5: Traveling Salesperson Problem (TSP)</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def tsp_brute(dist):
+    # dist: 2D matrix (n x n)
+    n = len(dist)
+    nodes = list(range(n))
+    best = float('inf')
+    for perm in permutations(nodes[1:]):
+        tour = [0] + list(perm) + [0]
+        cost = 0
+        for i in range(len(tour)-1):
+            cost += dist[tour[i]][tour[i+1]]
+        if cost &lt; best:
+            best = cost
+    return best
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def tsp_held_karp(dist):
+    # Held-Karp dynamic programming O(n^2 * 2^n)
+    n = len(dist)
+    # DP[mask][i] = minimum cost to reach set mask and end at i
+    dp = {}
+    for k in range(1, n):
+        dp[(1 &lt;&lt; k, k)] = dist[0][k]
+    for subset_size in range(2, n):
+        for subset in combinations(range(1, n), subset_size):
+            mask = 0
+            for bit in subset:
+                mask |= 1 &lt;&lt; bit
+            for k in subset:
+                prev_mask = mask ^ (1 &lt;&lt; k)
+                best = float('inf')
+                for m in subset:
+                    if m == k: continue
+                    val = dp.get((prev_mask, m), float('inf')) + dist[m][k]
+                    if val &lt; best:
+                        best = val
+                dp[(mask, k)] = best
+    full_mask = (1 &lt;&lt; n) - 2  # all except start(0)
+    res = float('inf')
+    for k in range(1, n):
+        res = min(res, dp.get((full_mask, k), float('inf')) + dist[k][0])
+    return res
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Traveling Salesperson Problem (TSP)</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Dynamic Programming (Held-Karp).</li><li>Improvement: Reduces complexity from O(n!) to O(n^2 * 2^n).</li><li>Result: For 6 cities, the green algorithm is ~2.4x faster.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_TSP.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 6: N-Queens</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def nqueens_brute(n, queens=None, col=None, diag1=None, diag2=None):
+    """Brute permutation approach (very slow)."""
+    if queens is None:
+        queens, col, diag1, diag2 = [], set(), set(), set()
+    if len(queens) == n:
+        return 1
+    count = 0
+    for row in range(n):
+        if row not in col and (row - len(queens)) not in diag1 and (row + len(queens)) not in diag2:
+            col.add(row)
+            diag1.add(row - len(queens))
+            diag2.add(row + len(queens))
+            count += nqueens_brute(n, queens + [row], col, diag1, diag2)
+            col.remove(row)
+            diag1.remove(row - len(queens))
+            diag2.remove(row + len(queens))
+    return count
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def nqueens_green(n, row=0, col=None, diag1=None, diag2=None):
+    """Optimized backtracking with early pruning."""
+    if col is None:
+        col, diag1, diag2 = set(), set(), set()
+    if row == n:
+        return 1
+    count = 0
+    for c in range(n):
+        if c not in col and (row - c) not in diag1 and (row + c) not in diag2:
+            col.add(c)
+            diag1.add(row - c)
+            diag2.add(row + c)
+            count += nqueens_green(n, row + 1, col, diag1, diag2)
+            col.remove(c)
+            diag1.remove(row - c)
+            diag2.remove(row + c)
+    return count
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: N-Queens</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Optimized Backtracking with Pruning.</li><li>Improvement: The "green" version is structured to explore valid placements row by row, which naturally prunes large parts of the search tree.</li><li>Result: For N=7, the green version is ~1.8x faster.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_N-Queens.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 7: DNA Health (String Matching)</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def dna_health_brute(genes, health, s):
+    """Brute: check every substring match."""
+    total = 0
+    for query in s:
+        for i in range(len(genes)):
+            if genes[i] in query:
+                total += health[i]
+    return total
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def dna_health_green(genes, health, s):
+    """Green: precompute gene dict for O(1) lookup."""
+    gene_set = {genes[i]: health[i] for i in range(len(genes))}
+    total = 0
+    for query in s:
+        for gene, h in gene_set.items():
+            if gene in query:
+                total += h
+    return total
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: DNA Health (String Matching)</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Pre-computation / Hashing.</li><li>Improvement: Using a hash map for genes improves lookup time, although the overall complexity remains similar in this simplified implementation. For the given small test cases, the overhead of creating the dictionary makes the "green" version slightly slower. This is an example of where the constant factors in Big-O notation matter for small inputs.</li><li>Result: For the small inputs tested, the brute-force was marginally faster. The benefit of the green strategy would appear with a much larger number of genes.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_DNA_Health.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 8: Build a Palindrome</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def palindrome_brute(s):
+    """Brute: check all substrings."""
+    n = len(s)
+    max_len = 0
+    for i in range(n):
+        for j in range(i+1, n+1):
+            substr = s[i:j]
+            if substr == substr[::-1]:
+                max_len = max(max_len, len(substr))
+    return max_len
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def palindrome_green(s):
+    """Green: DP table for longest palindromic substring."""
+    n = len(s)
+    if n == 0: return 0
+    dp = [[False] * n for _ in range(n)]
+    max_len = 1
+    for i in range(n):
+        dp[i][i] = True
+    for i in range(n-1):
+        if s[i] == s[i+1]:
+            dp[i][i+1] = True
+            max_len = 2
+    for length in range(3, n+1):
+        for i in range(n - length + 1):
+            j = i + length - 1
+            if s[i] == s[j] and dp[i+1][j-1]:
+                dp[i][j] = True
+                max_len = length
+    return max_len
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Build a Palindrome</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Dynamic Programming.</li><li>Improvement: Reduces complexity from O(n^3) to O(n^2).</li><li>Result: For a string of length 16, the green algorithm is ~2.6x faster.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_Palindrome.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 9: Sum of the Maximums (Range Maximum Query)</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def sum_max_brute(arr, queries):
+    """Brute: for each query, find max in range."""
+    result = 0
+    for l, r in queries:
+        result += max(arr[l:r+1])
+    return result
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def sum_max_green(arr, queries):
+    """Green: sparse table for RMQ."""
+    n = len(arr)
+    LOG = 20
+    sparse = [[0] * LOG for _ in range(n)]
+    for i in range(n):
+        sparse[i][0] = arr[i]
+    for j in range(1, LOG):
+        for i in range(n - (1 &lt;&lt; j) + 1):
+            sparse[i][j] = max(sparse[i][j-1], sparse[i + (1 &lt;&lt; (j-1))][j-1])
+    def query(l, r):
+        length = r - l + 1
+        j = (length.bit_length() - 1) if length &gt; 0 else 0
+        return max(sparse[l][j], sparse[r - (1 &lt;&lt; j) + 1][j]) if r - (1 &lt;&lt; j) + 1 &gt;= 0 else sparse[l][j]
+    result = 0
+    for l, r in queries:
+        result += query(l, r)
+    return result
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Sum of the Maximums (Range Maximum Query)</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Data Pre-computation (Sparse Table for RMQ).</li><li>Improvement: Shifts the workload to a one-time pre-computation, making subsequent queries much faster.</li><li>Result: The pre-computation overhead makes the green version slower for small inputs. This strategy is most effective when the number of queries is very large.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_Sum_of_Max.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Case 10: Reverse Shuffle Merge (RSM)</h3>
+                <div class="code-comparison">
+                    <div class="code-block">
+                        <h4>Brute Force</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def rsm_brute(s):
+    """Brute: try limited permutations."""
+    from itertools import permutations
+    from collections import Counter
+    n = len(s) // 2
+    s1, s2 = s[:n], s[n:]
+    c1, c2 = Counter(s1), Counter(s2)
+    # Try up to 1000 permutations to avoid timeout
+    count = 0
+    for i, perm in enumerate(permutations(s2)):
+        if i &gt; 1000: break
+        if ''.join(perm) == s1:
+            count += 1
+    return count
+                        </code></pre>
+                    </div>
+                    <div class="code-block">
+                        <h4>Green Strategy</h4>
+                        <pre><code class="python" data-trim data-noescape>
+def rsm_green(s):
+    """Green: DP + backtracking with pruning."""
+    from collections import Counter
+    n = len(s) // 2
+    s1, s2 = s[:n], s[n:]
+    count1, count2 = Counter(s1), Counter(s2)
+    def backtrack(idx, remaining):
+        if idx == n:
+            return 1 if sum(remaining.values()) == 0 else 0
+        count = 0
+        for char in sorted(remaining.keys()):
+            if remaining[char] &gt; 0:
+                remaining[char] -= 1
+                count += backtrack(idx + 1, remaining)
+                remaining[char] += 1
+        return count
+    return backtrack(0, count2.copy())
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+        
+            <section>
+                <h3>Results: Reverse Shuffle Merge (RSM)</h3>
+                <div class="flex-container">
+                    <div class="flex-item" style="flex: 0.4; font-size: 0.7em; text-align: left;">
+                         <div class="shadow-box">
+                            <h4>Analysis</h4>
+                            <ul><li>Strategy: Backtracking with Pruning.</li><li>Improvement: The backtracking algorithm systematically explores the search space, which is more efficient than random sampling of permutations.</li><li>Result: For the small inputs tested, the overhead of the recursive backtracking setup makes it slightly slower than the limited permutation check. This is another case where the true benefit of the improved algorithm would only show on larger or more complex inputs where the brute-force approach fails completely.</li></ul>
+                         </div>
+                    </div>
+                    <div class="flex-item" style="flex: 0.6;">
+                        <img src="/results/plot_RSM.png" style="max-height: 500px;">
+                    </div>
+                </div>
+            </section>
+        
+            <!-- Conclusion -->
+            <section>
+                <section>
+                    <h2 class="text-green">Results & conclusion</h2>
+                </section>
+                
+                <section>
+                    <h3>The Power of Scale</h3>
+                    <div style="font-size: 0.8em;">
+                        <p><strong>1 Request:</strong> 2.52% Energy Savings</p>
+                        <p><strong>1 Million Requests:</strong> ~25 MWh Saved</p>
+                         <div class="shadow-box" style="background: var(--jejakin-green); color: white; margin-top: 1rem;">
+                            <h3>1 Billion Requests = 25 GWh</h3>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Key Takeaways</h2>
+                     <ul style="font-size: 0.8em;">
+                        <li>Paris Agreement connects to your code via Net Zero targets.</li>
+                        <li>Algorithmic efficiency (Type 1 GSE) directly reduces Scope 2 emissions.</li>
+                        <li><strong>434x Speedup</strong> possible with simple Big-O optimization.</li>
+                        <li>Scale multiplies impact: Code smart.</li>
+                    </ul>
+                </section>
+                
+                <section class="title-slide">
+                    <h1>Thank You</h1>
+                    <p>Every Algorithm Choice is a Climate Choice.</p>
+                    <p style="margin-top: 3rem;">
+                        <small>hendri@stmik.tazkia.ac.id | hendri.karisma@jejakin.com</small>
+                    </p>
+                </section>
+            </section>
+            
+        </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
