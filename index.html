@@ -428,17 +428,17 @@
 
             <!-- CASE 1: COIN CHANGE - INTERACTIVE -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                     <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 1: Coin Change 🪙</h2>
                     <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                    <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0;">
+                    <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0;">
                         <!-- Left Column: Code Panels -->
                         <div style="display: flex; flex-direction: column; gap: 6px;">
                             <!-- Brute Force - Top -->
-                            <div class="code-panel" style="padding: 8px;">
+                            <div class="code-panel" style="padding: 6px;">
                                 <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                                <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def coin_brute(coins, n):
+                                <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def coin_brute(coins, n):
     if n == 0:
         return 1
     if n &lt; 0:
@@ -454,9 +454,9 @@
                             </div>
 
                             <!-- Green Code - Bottom -->
-                            <div class="code-panel" style="padding: 8px;">
+                            <div class="code-panel" style="padding: 6px;">
                                 <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                                <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def coin_green(coins, n):
+                                <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def coin_green(coins, n):
     dp = [0] * (n + 1)
     dp[0] = 1
     for coin in coins:
@@ -473,7 +473,7 @@
                         <!-- Right Column: Explanation & Chart -->
                         <div style="display: flex; flex-direction: column; gap: 6px;">
                             <!-- What Changed - Top -->
-                            <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                            <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                                 <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                                 <p style="margin: 2px 0;"><strong>Strategy:</strong> Dynamic Programming (Tabulation)</p>
                                 <p style="margin: 2px 0;"><strong>Key Change:</strong> Store computed results in dp array</p>
@@ -482,8 +482,8 @@
                             </div>
 
                             <!-- Chart - Bottom -->
-                            <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                                <img src="results/plot_Coin_Change.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="Coin Change Performance Chart">
+                            <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                                <img src="results/plot_Coin_Change.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="Coin Change Performance Chart">
                             </div>
                         </div>
                     </div>
@@ -496,17 +496,17 @@
 
             <!-- CASE 2: LCS -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 2: Longest Common Subsequence</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def lcs_brute(X, Y, m, n):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def lcs_brute(X, Y, m, n):
     if m == 0 or n == 0:
         return 0
     if X[m-1] == Y[n-1]:
@@ -521,9 +521,9 @@
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def lcs_green(X, Y):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def lcs_green(X, Y):
     m, n = len(X), len(Y)
     dp = [[0] * (n+1) for _ in range(m+1)]
 
@@ -543,7 +543,7 @@
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> 2D Dynamic Programming</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Build solution bottom-up using table</p>
@@ -552,8 +552,8 @@
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_LCS.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="LCS Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_LCS.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="LCS Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -564,17 +564,17 @@
 
             <!-- CASE 3: KNAPSACK -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 3: 0/1 Knapsack 🎒</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def knapsack_brute(W, wt, val, n):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def knapsack_brute(W, wt, val, n):
     if n == 0 or W == 0:
         return 0
     if wt[n-1] &gt; W:
@@ -591,9 +591,9 @@
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def knapsack_green(W, wt, val, n):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def knapsack_green(W, wt, val, n):
     dp = [[0] * (W+1) for _ in range(n+1)]
 
     for i in range(1, n+1):
@@ -616,7 +616,7 @@
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Dynamic Programming Table</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Store max value for each weight capacity</p>
@@ -625,8 +625,8 @@
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_Knapsack.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="Knapsack Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_Knapsack.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="Knapsack Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -637,17 +637,17 @@
 
             <!-- CASE 4: MATRIX CHAIN MULTIPLICATION -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 4: Matrix Chain Multiplication ⛓️</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def matrix_brute(p, i, j):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def matrix_brute(p, i, j):
     if i == j:
         return 0
     min_cost = float('inf')
@@ -664,9 +664,9 @@
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def matrix_green(p):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def matrix_green(p):
     n = len(p) - 1
     dp = [[0] * n for _ in range(n)]
 
@@ -689,7 +689,7 @@
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Bottom-up DP with optimal substructure</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Build solution for increasing chain lengths</p>
@@ -698,8 +698,8 @@
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_Matrix_Chain.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="Matrix Chain Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_Matrix_Chain.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="Matrix Chain Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -710,17 +710,17 @@
 
             <!-- CASE 5: TRAVELING SALESPERSON -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 5: Traveling Salesperson Problem 🗺️</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def tsp_brute(dist, visited, pos, n, count, cost):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def tsp_brute(dist, visited, pos, n, count, cost):
     if count == n and dist[pos][0]:
         return cost + dist[pos][0]
     min_cost = float('inf')
@@ -739,9 +739,9 @@
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def tsp_green(dist, mask, pos, n, dp):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def tsp_green(dist, mask, pos, n, dp):
     if mask == (1 &lt;&lt; n) - 1:
         return dist[pos][0]
     if dp[mask][pos] != -1:
@@ -765,7 +765,7 @@
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> DP with bitmask (memoization)</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Store visited sets as bitmask, avoid recalculation</p>
@@ -774,8 +774,8 @@
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_TSP.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="TSP Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_TSP.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="TSP Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -786,17 +786,17 @@
 
             <!-- CASE 6: N-QUEENS -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 6: N-Queens Problem ♛</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def queens_brute(n):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def queens_brute(n):
     count = 0
     def check(board):
         for i in range(n):
@@ -818,9 +818,9 @@
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def queens_green(n, row, cols, diag1, diag2):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def queens_green(n, row, cols, diag1, diag2):
     if row == n:
         return 1
     count = 0
@@ -847,7 +847,7 @@
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Backtracking with constraint propagation</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Track attacking positions, prune invalid branches early</p>
@@ -856,8 +856,8 @@
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_N-Queens.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="N-Queens Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_N-Queens.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="N-Queens Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -868,17 +868,17 @@
 
             <!-- CASE 7: DNA HEALTH -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 7: DNA Health Score 🧬</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def dna_health_brute(genes, health, strand):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def dna_health_brute(genes, health, strand):
     score = 0
     # Check every gene against every position
     for gene in genes:
@@ -898,7 +898,7 @@
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
                             <pre style="margin: 6px 0;"><code class="language-python" style="font-size: 0.75em;">class TrieNode:
     def __init__(self):
@@ -935,7 +935,7 @@ def dna_health_green(genes, health, strand):
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Trie data structure + single pass</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Pre-build search structure, avoid repeated string matching</p>
@@ -944,8 +944,8 @@ def dna_health_green(genes, health, strand):
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_DNA_Health.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="DNA Health Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_DNA_Health.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="DNA Health Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -956,17 +956,17 @@ def dna_health_green(genes, health, strand):
 
             <!-- CASE 8: PALINDROME PARTITIONING -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 8: Palindrome Partitioning ✂️</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def is_palindrome(s, i, j):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def is_palindrome(s, i, j):
     while i &lt; j:
         if s[i] != s[j]:
             return False
@@ -990,9 +990,9 @@ def pal_brute(s, i, n):
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def pal_green(s):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def pal_green(s):
     n = len(s)
     dp = [0] * n
     pal = [[False] * n for _ in range(n)]
@@ -1025,7 +1025,7 @@ def pal_brute(s, i, n):
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Pre-compute palindromes + DP for cuts</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Avoid checking same substring multiple times</p>
@@ -1034,8 +1034,8 @@ def pal_brute(s, i, n):
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_Palindrome.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="Palindrome Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_Palindrome.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="Palindrome Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -1046,17 +1046,17 @@ def pal_brute(s, i, n):
 
             <!-- CASE 9: SUM OF MAXIMUMS -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 9: Sum of Subarray Maximums 📊</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def sum_max_brute(arr):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def sum_max_brute(arr):
     total = 0
     n = len(arr)
     # Check all subarrays
@@ -1074,9 +1074,9 @@ def pal_brute(s, i, n):
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def sum_max_green(arr):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def sum_max_green(arr):
     n = len(arr)
     left = [0] * n
     right = [0] * n
@@ -1112,7 +1112,7 @@ def pal_brute(s, i, n):
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Monotonic stack to find contribution ranges</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Calculate how many subarrays each element dominates</p>
@@ -1121,8 +1121,8 @@ def pal_brute(s, i, n):
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_Sum_of_Max.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="Sum of Max Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_Sum_of_Max.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="Sum of Max Performance Chart">
                         </div>
                     </div>
                 </div>
@@ -1133,17 +1133,17 @@ def pal_brute(s, i, n):
 
             <!-- CASE 10: ROD CUTTING -->
             <section data-auto-animate>
-                <div style="max-height: 88vh; overflow-y: auto; overflow-x: hidden; padding-right: 10px; padding-bottom: 20px;">
+                <div style="max-height: 82vh; overflow-y: auto; overflow-x: hidden; padding-right: 8px; padding-bottom: 150px;">
                 <h2 style="margin-bottom: 2px; margin-top: -10px;">Case 10: Rod Cutting Problem 📏</h2>
                 <div class="green-line" style="margin-bottom: 5px;"></div>
 
-                <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; margin-top: 0; ">
+                <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 8px; margin-top: 0; ">
                     <!-- Left Column: Code Panels -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- Brute Force - Top -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header" style="font-size: 0.8em; padding: 4px 8px;">❌ BRUTE FORCE</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def rod_brute(prices, n):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def rod_brute(prices, n):
     if n &lt;= 0:
         return 0
     max_val = float('-inf')
@@ -1159,9 +1159,9 @@ def pal_brute(s, i, n):
                         </div>
 
                         <!-- Green Code - Bottom -->
-                        <div class="code-panel" style="padding: 8px;">
+                        <div class="code-panel" style="padding: 6px;">
                             <div class="code-header green" style="font-size: 0.8em; padding: 4px 8px;">✅ GREEN (DP)</div>
-                            <pre style="margin: 5px 0;"><code class="language-python" style="font-size: 0.68em;">def rod_green(prices, n):
+                            <pre style="margin: 3px 0;"><code class="language-python" style="font-size: 0.62em;">def rod_green(prices, n):
     dp = [0] * (n + 1)
     for i in range(1, n+1):
         max_val = float('-inf')
@@ -1180,7 +1180,7 @@ def pal_brute(s, i, n):
                     <!-- Right Column: Explanation & Chart -->
                     <div style="display: flex; flex-direction: column; gap: 6px;">
                         <!-- What Changed - Top -->
-                        <div class="explanation-box" style="padding: 8px; font-size: 0.75em;">
+                        <div class="explanation-box" style="padding: 6px; font-size: 0.7em;">
                             <h3 style="font-size: 0.95em; margin-bottom: 4px;">💡 What Changed?</h3>
                             <p style="margin: 2px 0;"><strong>Strategy:</strong> Bottom-up DP with memoization</p>
                             <p style="margin: 2px 0;"><strong>Key Change:</strong> Store max revenue for each length</p>
@@ -1189,8 +1189,8 @@ def pal_brute(s, i, n):
                         </div>
 
                         <!-- Chart - Bottom -->
-                        <div style="background: white; padding: 10px; border-radius: 8px; border: 2px solid var(--sage-green);">
-                            <img src="results/plot_RSM.png" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; border-radius: 6px;" alt="Rod Cutting Performance Chart">
+                        <div style="background: white; padding: 8px; border-radius: 8px; border: 2px solid var(--sage-green);">
+                            <img src="results/plot_RSM.png" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 6px;" alt="Rod Cutting Performance Chart">
                         </div>
                     </div>
                 </div>
