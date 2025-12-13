@@ -40,8 +40,4 @@ yarn-error.log*
 *.suo
 *.user
 *.bak
-*.png
-*.svg
-*.jpg
-*.gif
 
